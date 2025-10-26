@@ -1,0 +1,1569 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+   <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Edu Gesso - Gesso Liso Profissional</title>
+<meta name="description" content="Serviço profissional de gesso liso para construtoras e profissionais da área em Suzano e grande São Paulo. Atendimento diferenciado, organização e rapidez na execução.">
+<meta name="author" content="Edu Gesso">
+<meta name="robots" content="index, follow">
+
+<!-- Open Graph -->
+<meta property="og:title" content="Edu Gesso - Gesso Liso Profissional">
+<meta property="og:description" content="Serviço profissional de gesso liso em Suzano e Grande São Paulo. Rapidez, organização e acabamento perfeito.">
+<meta property="og:image" content="https://eduardogesso2025.web.app/assets/image/social/card_compartilha_edu.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://eduardogesso2025.web.app">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+
+<!-- Twitter -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Edu Gesso - Gesso Liso Profissional">
+<meta name="twitter:description" content="Serviço profissional de gesso liso em Suzano e Grande São Paulo. Rapidez, organização e acabamento perfeito.">
+<meta name="twitter:image" content="https://eduardogesso2025.web.app/assets/image/social/card_compartilha_edu.png">
+
+<!-- Favicons -->
+<link rel="icon" type="image/png" sizes="32x32" href="assets/image/social/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="192x192" href="assets/image/social/android-chrome-192x192.png">
+<link rel="apple-touch-icon" sizes="180x180" href="assets/image/social/apple-touch-icon.png">
+<link rel="manifest" href="assets/image/social/site.webmanifest">
+
+<!-- Cor da barra do navegador -->
+<meta name="theme-color" content="#1e40af">
+
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="canonical" href="https://www.exemplo.com/pagina-principal/" />
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Arial', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            overflow-x: hidden;
+        }
+        .container {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        /* Header */
+        header {
+            background: white;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 1rem 0;
+        }
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+        }
+        .logo img {
+            max-height: 80px;
+            width: auto;
+            transform: scale(1.6);
+        }
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+        }
+        nav a {
+            text-decoration: none;
+            color: #333;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #1e40af;
+        }
+        .mobile-menu-btn {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 2rem;
+            cursor: pointer;
+            color: #1e40af;
+        }
+        /* Ícones sociais */
+        .header-social {
+            display: flex;
+            gap: 10px;
+        }
+        .header-social a {
+            color: #1e40af;
+            font-size: 1.4rem;
+            transition: color 0.3s;
+        }
+        .header-social a:hover {
+            color: #3b82f6;
+        }
+        /* Mobile Menu */
+        .mobile-menu {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            background: rgba(0,0,0,0.9);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            z-index: 2000;
+            opacity: 0;
+            visibility: hidden;
+            transition: all 0.3s ease;
+        }
+        .mobile-menu.active {
+            opacity: 1;
+            visibility: visible;
+        }
+        .mobile-menu ul {
+            list-style: none;
+            text-align: center;
+        }
+        .mobile-menu li {
+            margin-bottom: 2rem;
+        }
+        .mobile-menu a {
+            color: white;
+            font-size: 1.5rem;
+            text-decoration: none;
+            transition: color 0.3s;
+        }
+        .mobile-menu a:hover {
+            color: #3b82f6;
+        }
+        .close-menu {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: none;
+            border: none;
+            color: white;
+            font-size: 2rem;
+            cursor: pointer;
+        }
+        /* Hero Section */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            padding: 0 5%;
+        }
+        .hero-content {
+            position: relative;
+            z-index: 3;
+            color: white;
+            max-width: 600px;
+        }
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            animation: fadeInUp 1s ease-out;
+        }
+        .hero p {
+            font-size: 1.2rem;
+            margin-bottom: 2rem;
+            animation: fadeInUp 1s ease-out 0.2s both;
+        }
+        .hero-btn {
+            background: #fbbf24;
+            color: #1e40af;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: fadeInUp 1s ease-out 0.4s both;
+            margin-right: 10px;
+        }
+        .hero-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        /* Carrossel Responsivo */
+        .hero-carousel-container {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            z-index: 1;
+            overflow: hidden;
+        }
+        .hero-carousel {
+            display: flex;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.5s ease-in-out;
+        }
+        .carousel-slide {
+            min-width: 100%;
+            height: 100%;
+        }
+        .carousel-slide img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+        .carousel-nav {
+            position: absolute;
+            bottom: 15px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 10px;
+            z-index: 2;
+        }
+        .carousel-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.5);
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .carousel-dot.active {
+            background: white;
+        }
+        .whatsapp-btn {
+            background: #25d366;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s, box-shadow 0.3s;
+            animation: fadeInUp 1s ease-out 0.4s both;
+        }
+        .whatsapp-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.2);
+        }
+        /* Modal */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 2000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0,0,0,0.5);
+            animation: fadeIn 0.3s;
+            overflow-y: auto;
+        }
+        .modal-content {
+            background-color: white;
+            margin: 5% auto;
+            border-radius: 10px;
+            width: 90%;
+            max-width: 900px;
+            position: relative;
+            animation: slideIn 0.3s;
+            display: flex;
+            flex-direction: column;
+        }
+        .modal-left {
+            background: #fbbf24;
+            padding: 40px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 100%;
+        }
+        .modal-right {
+            background: white;
+            padding: 32px;
+            position: relative;
+            width: 100%;
+        }
+        @media (min-width: 768px) {
+            .modal-content {
+                flex-direction: row;
+            }
+            .modal-left {
+                width: 50%;
+            }
+            .modal-right {
+                width: 50%;
+            }
+        }
+        .close {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            cursor: pointer;
+            position: absolute;
+            right: 15px;
+            top: 10px;
+        }
+        .close:hover {
+            color: #000;
+        }
+        .modal h2 {
+            color: #1e40af;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+        .form-group {
+            margin-bottom: 15px;
+        }
+        .form-group label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+            color: #333;
+        }
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 10px;
+            border: 2px solid #e5e7eb;
+            border-radius: 5px;
+            font-size: 16px;
+        }
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: #1e40af;
+        }
+        .submit-btn {
+            background: #1e40af;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+            width: 100%;
+            font-weight: bold;
+            transition: background 0.3s;
+        }
+        .submit-btn:hover {
+            background: #1e3a8a;
+        }
+        /* Sobre Section */
+        .section {
+            padding: 80px 0;
+        }
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            color: #1e40af;
+            margin-bottom: 3rem;
+        }
+        .about-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: center;
+        }
+        .about-text h3 {
+            font-size: 1.8rem;
+            color: #1e40af;
+            margin-bottom: 1rem;
+        }
+        .about-text p {
+            margin-bottom: 1rem;
+            color: #666;
+        }
+        .about-image {
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        .about-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        /* Serviços Section - Modernizada */
+        .services-section {
+            background: linear-gradient(135deg, #f8fafc 0%, #eef2ff 100%);
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+        .services-section::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: radial-gradient(circle at top right, rgba(30, 64, 175, 0.05) 0%, transparent 50%);
+            z-index: 0;
+        }
+        .services-container {
+            position: relative;
+            z-index: 1;
+        }
+        .services-header {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 60px;
+        }
+        .services-header h2 {
+            font-size: 2.8rem;
+            color: #1e40af;
+            margin-bottom: 1rem;
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .services-header p {
+            color: #64748b;
+            font-size: 1.2rem;
+            line-height: 1.7;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .service-card {
+            background: white;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            height: 420px;
+            display: flex;
+            flex-direction: column;
+        }
+        .service-card:hover {
+            transform: translateY(-15px);
+            box-shadow: 0 20px 40px rgba(30, 64, 175, 0.15);
+        }
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 200px;
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+            z-index: 1;
+        }
+        .service-image {
+            position: relative;
+            height: 200px;
+            overflow: hidden;
+            z-index: 2;
+        }
+        .service-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            transition: transform 0.5s ease;
+        }
+        .service-card:hover .service-image img {
+            transform: scale(1.1);
+        }
+        .service-content {
+            padding: 25px;
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            z-index: 3;
+        }
+        .service-icon {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            color: #1e40af;
+        }
+        .service-card h3 {
+            font-size: 1.5rem;
+            color: #1e40af;
+            margin-bottom: 15px;
+            font-weight: 700;
+        }
+        .service-card p {
+            color: #64748b;
+            margin-bottom: 20px;
+            line-height: 1.6;
+            flex: 1;
+        }
+        .service-features {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-top: auto;
+        }
+        .feature-tag {
+            background: #dbeafe;
+            color: #1e40af;
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 0.85rem;
+            font-weight: 600;
+        }
+      
+        /* Galeria Section */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.gallery-item {
+  border-radius: 10px;
+  overflow: hidden;
+  position: relative;
+  height: 250px;
+  opacity: 0;
+  transform: translateY(50px);
+}
+
+.gallery-item.visible {
+  animation: fadeUp 0.8s forwards;
+}
+
+/* Animação ao aparecer */
+@keyframes fadeUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+.gallery-item:hover img {
+  transform: scale(1.05);
+}
+
+.gallery-overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: rgba(30, 64, 175, 0.9);
+  color: white;
+  padding: 1rem;
+  transform: translateY(100%);
+  transition: transform 0.3s ease;
+}
+.gallery-item:hover .gallery-overlay {
+  transform: translateY(0);
+}
+
+/* Botão Saiba Mais */
+.gallery-button {
+  text-align: center;
+  margin-top: 2rem;
+}
+.btn-saiba-mais {
+  display: inline-block;
+  padding: 12px 24px;
+  background: #1e40af;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+.btn-saiba-mais:hover {
+  background: #2563eb;
+}
+
+
+        /* Depoimentos Section */
+        .testimonials {
+            background: linear-gradient(135deg, #1e40af 0%, #3b82f6 100%);
+            color: white;
+        }
+        .testimonials .section-title {
+            color: white;
+        }
+        .testimonial-card {
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            padding: 2rem;
+            backdrop-filter: blur(10px);
+            margin-bottom: 2rem;
+        }
+        .testimonial-rating {
+            color: #fbbf24;
+            margin-bottom: 1rem;
+        }
+        .testimonial-author {
+            font-weight: bold;
+            margin-top: 1rem;
+            display: block;
+        }
+        /* Contato Section */
+        .contact-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+        }
+        .contact-info h3 {
+            color: #1e40af;
+            margin-bottom: 2rem;
+        }
+        .contact-item {
+            display: flex;
+            align-items: center;
+            margin-bottom: 1.5rem;
+        }
+        .contact-icon {
+            width: 50px;
+            height: 50px;
+            background: #1e40af;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+        .contact-form .form-group {
+            margin-bottom: 1.5rem;
+        }
+        .contact-form input,
+        .contact-form textarea {
+            width: 100%;
+            padding: 12px;
+            border: 2px solid #e5e7eb;
+            border-radius: 5px;
+            font-size: 1rem;
+        }
+        .contact-form input:focus,
+        .contact-form textarea:focus {
+            outline: none;
+            border-color: #1e40af;
+        }
+        .contact-btn {
+            background: #1e40af;
+            color: white;
+            padding: 12px 30px;
+            border: none;
+            border-radius: 5px;
+            font-size: 1rem;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .contact-btn:hover {
+            background: #1e3a8a;
+        }
+        /* Footer */
+        footer {
+            background: #1e293b;
+            color: white;
+            padding: 4rem 0 2rem;
+        }
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+        .footer-section h4 {
+            color: #fbbf24;
+            margin-bottom: 1rem;
+        }
+        .footer-links a {
+            display: block;
+            color: #cbd5e1;
+            text-decoration: none;
+            margin-bottom: 0.5rem;
+            transition: color 0.3s;
+        }
+        .footer-links a:hover {
+            color: #fbbf24;
+        }
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            margin-top: 1rem;
+        }
+        .social-link {
+            width: 40px;
+            height: 40px;
+            background: #334155;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            transition: background 0.3s;
+        }
+        .social-link:hover {
+            background: #fbbf24;
+        }
+        .footer-bottom {
+            text-align: center;
+            padding-top: 2rem;
+            border-top: 1px solid #334155;
+            color: #94a3b8;
+        }
+        /* WhatsApp Flutuante */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            z-index: 1000;
+            width: 60px;
+            height: 60px;
+            background: #085ddb;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            text-decoration: none;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+            box-shadow: 0 6px 20px rgba(0,0,0,0.3);
+        }
+
+    /* Botão flutuante - seta para o topo */
+.arrow-up {
+  position: fixed;
+  bottom: 100px;
+  right: 20px;
+  width: 48px;
+  height: 48px;
+  background-color: #a6d0e4;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 1000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: opacity 0.3s ease, visibility 0.3s ease;
+  opacity: 0;
+  visibility: hidden;
+}
+
+.arrow-up svg {
+  width: 24px;
+  height: 24px;
+  fill: white;
+}
+
+.arrow-up:hover {
+  background-color: #1c2ae0;
+}
+
+/* Mostrar botão quando rolar a página */
+.arrow-up.show {
+  opacity: 1;
+  visibility: visible;
+}
+
+
+
+    
+
+
+        /* Animações */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        @keyframes assemble {
+            0% {
+                opacity: 0;
+                transform: translateX(100px) rotate(10deg);
+            }
+            100% {
+                opacity: 0.8;
+                transform: translateX(0) rotate(0deg);
+            }
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateY(-50px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* Responsivo */
+        @media (max-width: 992px) {
+            .hero {
+                flex-direction: column;
+                justify-content: center;
+                text-align: center;
+                padding: 0 20px;
+            }
+            .hero-content {
+                margin-bottom: 30px;
+                max-width: 100%;
+            }
+            .hero-btn, .whatsapp-btn {
+                display: block;
+                margin: 10px auto;
+                width: 80%;
+            }
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            .services-header h2 {
+                font-size: 2.2rem;
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .mobile-menu-btn {
+                display: block;
+                font-size: 2rem;
+            }
+            nav ul {
+                display: none;
+            }
+            .header-content {
+                justify-content: space-between;
+            }
+            .logo {
+                order: 1;
+                margin-right: auto;
+            }
+            .header-social {
+                order: 2;
+                margin-left: 15px;
+                margin-right: 20px;
+            }
+            .mobile-menu-btn {
+                order: 3;
+            }
+            .hero-content h1 {
+                font-size: 2rem;
+            }
+            .hero-content p {
+                font-size: 1rem;
+            }
+            .about-content,
+            .contact-content {
+                grid-template-columns: 1fr;
+            }
+            .whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+            }
+
+            .arrow-up {
+                bottom: 80px; /* Evita conflito com outros botões flutuantes no mobile */
+                width: 44px;
+                height: 44px;
+            }
+
+            .arrow-up svg {
+                width: 22px;
+                height: 22px;
+            }
+    }
+
+            .service-card {
+                height: auto;
+            }
+            .service-card::before {
+                height: 180px;
+            }
+            .service-image {
+                height: 180px;
+            }
+        
+        .hidden {
+            display: none;
+        }
+        /* FAQ Section */
+        .faq-item {
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            overflow: hidden;
+            margin-bottom: 1rem;
+        }
+        .faq-question {
+            width: 100%;
+            text-align: left;
+            padding: 1.5rem;
+            border: none;
+            background: none;
+            font-size: 1.1rem;
+            font-weight: 500;
+            color: #333;
+            cursor: pointer;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        .faq-answer {
+            padding: 0 1.5rem 1.5rem;
+            color: #666;
+            display: none;
+        }
+        .faq-question i {
+            transition: transform 0.3s;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="assets/image/social/logo_edugesso.webp" alt="GessoPro Logo">
+                </div>
+                <div class="header-social">
+                    <a href="https://facebook.com" target="_blank" aria-label="Facebook">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="https://instagram.com" target="_blank" aria-label="Instagram">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                </div>
+                <button class="mobile-menu-btn" id="mobileMenuBtn">☰</button>
+                <nav>
+                    <ul id="navMenu">
+                        <li><a href="#home">Início</a></li>
+                        <li><a href="#about">Sobre</a></li>
+                        <li><a href="#services">Serviços</a></li>
+                        <li><a href="#gallery">Galeria</a></li>
+                        <li><a href="#testimonials">Depoimentos</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+        <button class="close-menu" id="closeMenu">×</button>
+        <ul>
+            <li><a href="#home" onclick="closeMobileMenu()">Início</a></li>
+            <li><a href="#about" onclick="closeMobileMenu()">Sobre</a></li>
+            <li><a href="#services" onclick="closeMobileMenu()">Serviços</a></li>
+            <li><a href="#gallery" onclick="closeMobileMenu()">Galeria</a></li>
+            <li><a href="#testimonials" onclick="closeMobileMenu()">Depoimentos</a></li>
+            <li><a href="#contact" onclick="closeMobileMenu()">Contato</a></li>
+        </ul>
+    </div>
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <!-- Carrossel agora está por trás do conteúdo -->
+        <div class="hero-carousel-container">
+            <div class="hero-carousel" id="heroCarousel">
+                <div class="carousel-slide">
+                    <img src="assets/image/galeria-hero/equipe_drywall_1920x1080.webp" alt="Imagem 1">
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/image/galeria-hero/moldura_gesso_1920x1080.webp" alt="Imagem 2">
+                </div>
+                <div class="carousel-slide">
+                    <img src="assets/image/galeria-hero/passar_massa_1920x1080.webp" alt="Imagem 3">
+                </div>
+            </div>
+            <div class="carousel-nav" id="carouselNav"></div>
+        </div>
+        <!-- Conteúdo do hero sobreposto ao carrossel -->
+        <div class="container">
+            <div class="hero-content">
+                <h1>Gesso Liso de Excelência para Profissionais</h1>
+                <p>Atendimento diferenciado, organização e rapidez na execução para profissionais da construção civil em São Paulo</p>
+                <button class="hero-btn" id="scheduleBtn">Solicitar Orçamento</button>
+                <button class="whatsapp-btn" onclick="window.open('https://wa.me/5511999999999', '_blank')">WhatsApp</button>
+            </div>
+        </div>
+    </section>
+    <!-- Modal de Agendamento -->
+    <div id="scheduleModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-left">
+                <h2>Agende Seu <span style="color: #fed7aa;">Orçamento</span></h2>
+                <p>Preencha o formulário ao lado e entraremos em contato para agendar uma visita técnica sem compromisso.</p>
+                <div style="margin-top: 24px;">
+                    <div style="display: flex; align-items: flex-start; margin-bottom: 16px;">
+                        <div style="background: #fbbf24; padding: 8px; border-radius: 50%; margin-right: 16px;">
+                            <i class="fas fa-check" style="color: white;"></i>
+                        </div>
+                        <p>Atendimento rápido e personalizado</p>
+                    </div>
+                    <div style="display: flex; align-items: flex-start; margin-bottom: 16px;">
+                        <div style="background: #fbbf24; padding: 8px; border-radius: 50%; margin-right: 16px;">
+                            <i class="fas fa-check" style="color: white;"></i>
+                        </div>
+                        <p>Orçamento com uma taxa de R$50 (valor convertido no serviço fechado).</p>
+                    </div>
+                    <div style="display: flex; align-items: flex-start; margin-bottom: 16px;">
+                        <div style="background: #fbbf24; padding: 8px; border-radius: 50%; margin-right: 16px;">
+                            <i class="fas fa-check" style="color: white;"></i>
+                        </div>
+                        <p>Profissional qualificado e experiente</p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-right">
+                <span class="close">&times;</span>
+                <h2>Solicitar Orçamento</h2>
+                <form id="scheduleForm">
+                    <div class="form-group">
+                        <label for="name">Nome Completo</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Telefone</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="service">Tipo de Serviço</label>
+                        <select id="service" name="service" required>
+                            <option value="">Selecione um serviço</option>
+                            <option value="gesso_liso">Gesso Liso</option>
+                            <option value="forro_gesso">Forro de Gesso</option>
+                            <option value="divisoria_gesso">Divisórias de Gesso</option>
+                            <option value="reparo">Reparo e Acabamento</option>
+                            <option value="outro">Outro</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="location">Localização (Bairro)</label>
+                        <input type="text" id="location" name="location" placeholder="Ex: Vila Olímpia, Jardins..." required>
+                    </div>
+                    <div class="form-group">
+                        <label for="date">Data Desejada</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Detalhes do Projeto</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Descreva seu projeto, tamanho da área, especificações técnicas..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Solicitar Orçamento</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    <!-- Sobre Section -->
+    <section class="section" id="about">
+        <div class="container">
+            <h2 class="section-title">Sobre Nossa Empresa</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Experiência e Profissionalismo</h3>
+                    <p>Com mais de 6 anos de experiência no mercado de gesso liso, somos especializados em atender profissionais da construção civil com soluções de alta qualidade e acabamento impecável.</p>
+                    <p>Nossa equipe é composta por profissionais altamente qualificados, comprometidos com a excelência e satisfação dos nossos clientes. Atendemos toda a região de São Paulo com foco em qualidade, pontualidade e organização.</p>
+                    <ul style="margin-top: 1rem; color: #666;">
+                        <li style="margin-bottom: 0.5rem;"> Equipe especializada e treinada</li>
+                        <li style="margin-bottom: 0.5rem;"> Materiais de primeira qualidade</li>
+                        <li style="margin-bottom: 0.5rem;"> Garantia de 5 anos nos serviços</li>
+                        <li> Atendimento personalizado para profissionais</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="assets/image/social/edu-sobre-serviço.png" alt="Profissional com uniforme">
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Serviços Section - Modernizada -->
+    <section class="services-section" id="services">
+        <div class="container services-container">
+            <div class="services-header">
+                <h2>Nossos Serviços </h2>
+                <p>Soluções especializadas para profissionais da construção civil, com acabamento impecável e atendimento personalizado.</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="assets/image/card-servico/gesso_parede_800x600.webp" alt="Gesso Liso">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">✨</div>
+                        <h3>Gesso Liso </h3>
+                        <p>Acabamento perfeito para paredes e tetos, substituindo o reboco tradicional com superfície totalmente uniforme e pronta para pintura.</p>
+                        <div class="service-features">
+                            <span class="feature-tag">Acabamento impecável</span>
+                            <span class="feature-tag">Resistente</span>
+                            <span class="feature-tag">Moderno</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="assets/image/card-servico/moldura_gesso_800x600.webp" alt="Moldura Decorativa">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">🎨</div>
+                        <h3>Molduras Decorativas</h3>
+                        <p>Detalhes elegantes que valorizam qualquer ambiente, trazendo sofisticação e personalidade ao seu projeto.</p>
+                        <div class="service-features">
+                            <span class="feature-tag">Design exclusivo</span>
+                            <span class="feature-tag">Sofisticação</span>
+                            <span class="feature-tag">Personalizado</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="service-card">
+                    <div class="service-image">
+                        <img src="assets/image/card-servico/divisoria_drywall_800x600.webp" alt="Divisórias de Drywall">
+                    </div>
+                    <div class="service-content">
+                        <div class="service-icon">🏗️</div>
+                        <h3>Divisórias de Drywall</h3>
+                        <p>Soluções modernas e eficientes para divisão de ambientes, com isolamento acústico e térmico superior.</p>
+                        <div class="service-features">
+                            <span class="feature-tag">Isolamento acústico</span>
+                            <span class="feature-tag">Rápida instalação</span>
+                            <span class="feature-tag">Leve</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+<!-- Galeria Section -->
+<section class="section" id="gallery">
+  <div class="container">
+    <h2 class="section-title">Nossa Galeria</h2>
+
+    <div class="gallery-grid" id="galleryGrid">
+      <div class="gallery-item" data-before="assets/image/card-servico/servico1before_800x600.webp" data-after="assets/image/card-servico/servico1after_800x600.webp">
+        <img src="assets/image/card-servico/servico1before_800x600.webp" alt="Residência antes e depois em suzano">
+        <div class="gallery-overlay">
+          <h4>Residência - Gesso liso </h4>
+          <p>Suzano</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-before="https://placehold.co/400x300/2563eb/ffffff?text=Apartamento+Antes" data-after="https://placehold.co/400x300/1e40af/ffffff?text=Apartamento+Depois">
+        <img src="https://placehold.co/400x300/2563eb/ffffff?text=Apartamento+Antes" alt="Apartamento Jardins">
+        <div class="gallery-overlay">
+          <h4>Apartamento de Luxo</h4>
+          <p>Jardins</p>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-before="https://placehold.co/400x300/3b82f6/ffffff?text=Clínica+Antes" data-after="https://placehold.co/400x300/1d4ed8/ffffff?text=Clínica+Depois">
+        <img src="https://placehold.co/400x300/3b82f6/ffffff?text=Clínica+Antes" alt="Clínica Pinheiros">
+        <div class="gallery-overlay">
+          <h4>Clínica Médica</h4>
+          <p>Pinheiros</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Botão Saiba Mais -->
+    <div class="gallery-button">
+      <a href="https://instagram.com/seuInstagram" target="_blank" class="btn-saiba-mais">Saiba Mais</a>
+    </div>
+  </div>
+</section>
+
+
+    <!-- Depoimentos Section -->
+    <section class="section testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">O que dizem nossos clientes</h2>
+            <div class="testimonials-container">
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        ★★★★★
+                    </div>
+                    <p>"Excelente trabalho! O acabamento do gesso liso ficou perfeito. Profissionais comprometidos e atendimento diferenciado. Recomendo fortemente!"</p>
+                    <span class="testimonial-author">Carlos Silva - Arquiteto</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        ★★★★★
+                    </div>
+                    <p>"Rapidez e qualidade impressionantes. Trabalhamos em diversos projetos e sempre cumpriram prazos com excelência. Profissionais de verdade!"</p>
+                    <span class="testimonial-author">Mariana Costa - Engenheira Civil</span>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-rating">
+                        ★★★★★
+                    </div>
+                    <p>"Atendimento personalizado e soluções sob medida. A organização no serviço e a qualidade dos acabamentos superaram nossas expectativas."</p>
+                    <span class="testimonial-author">Roberto Almeida - Construtora</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- FAQ Section -->
+    <section class="section" id="faq" style="background: #f8fafc;">
+        <div class="container">
+            <h2 class="section-title">Perguntas <span style="color: #fbbf24;">Frequentes</span></h2>
+            <p style="text-align: center; color: #666; max-width: 600px; margin: 0 auto 3rem;">Tire suas dúvidas sobre nossos serviços e processos.</p>
+            <div style="max-width: 800px; margin: 0 auto;">
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Qual é o tempo médio para execução de um serviço de gesso liso?</span>
+                        <i class="fas fa-chevron-down" style="color: #fbbf24;"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>O tempo de execução varia de acordo com o tamanho do ambiente e as condições da superfície. Em média, para um cômodo de 20m², o serviço leva de 2 a 3 dias, incluindo preparação, aplicação e acabamento.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Preciso preparar o ambiente antes da aplicação do gesso?</span>
+                        <i class="fas fa-chevron-down" style="color: #fbbf24;"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Recomendamos que o ambiente esteja limpo e livre de móveis ou objetos que possam atrapalhar o trabalho. Em alguns casos, pode ser necessário remover revestimentos antigos ou imperfeições maiores, mas nossa equipe pode orientar sobre isso durante a visita técnica.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>O gesso liso pode ser aplicado sobre qualquer superfície?</span>
+                        <i class="fas fa-chevron-down" style="color: #fbbf24;"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>O gesso liso pode ser aplicado sobre alvenaria, concreto, blocos estruturais e outros substratos, desde que devidamente preparados. Em alguns casos específicos, pode ser necessário um tratamento prévio da superfície, que será avaliado durante nossa visita técnica.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Qual a diferença entre gesso liso e gesso comum?</span>
+                        <i class="fas fa-chevron-down" style="color: #fbbf24;"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>O gesso liso proporciona um acabamento perfeito, sem imperfeições ou marcas, ideal para quem deseja paredes e tetos uniformes. Já o gesso comum pode apresentar pequenas irregularidades e geralmente requer massa corrida ou outro acabamento posterior.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <button class="faq-question">
+                        <span>Qual o prazo para agendamento da visita técnica?</span>
+                        <i class="fas fa-chevron-down" style="color: #fbbf24;"></i>
+                    </button>
+                    <div class="faq-answer">
+                        <p>Normalmente agendamos as visitas técnicas dentro de 2 a 3 dias úteis após o contato, dependendo da disponibilidade do cliente e da região. Para urgências, podemos avaliar a possibilidade de atendimento no mesmo dia ou no dia seguinte.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contato Section -->
+    <section class="section" id="contact">
+        <div class="container">
+            <h2 class="section-title">Entre em Contato</h2>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3>Informações de Contato</h3>
+                    <div class="contact-item">
+                        <div class="contact-icon">📱</div>
+                        <div>(11) 99999-9999</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">✉️</div>
+                        <div>contato@gessopro.com.br</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>São Paulo - SP (atendimento em toda a região)</div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <p>Segunda a Sexta: 8h às 18h</p>
+                            <p>Sábado: 8h às 12h</p>
+                        </div>
+                    </div>
+                    <button class="whatsapp-btn" onclick="window.open('https://wa.me/5511999999999', '_blank')" style="margin-top: 15px; width: 100%;">
+                        Falar no WhatsApp
+                    </button>
+                </div>
+                <div class="contact-form">
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nome Completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Telefone" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Mensagem" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="contact-btn">Enviar Mensagem</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Edugesso</h4>
+                    <p>Especialistas em gesso liso para profissionais da construção civil em São Paulo. Atendimento diferenciado, organização e rapidez.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-link">f</a>
+                        <a href="#" class="social-link">in</a>
+                        <a href="#" class="social-link">ig</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Links Rápidos</h4>
+                    <div class="footer-links">
+                        <a href="#home">Início</a>
+                        <a href="#about">Sobre</a>
+                        <a href="#services">Serviços</a>
+                        <a href="#gallery">Galeria</a>
+                        <a href="#contact">Contato</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Áreas de Atuação</h4>
+                    <p style="color: #94a3b8; font-size: 0.9rem;">
+                        Vila Olímpia, Jardins, Pinheiros, Moema, Itaim Bibi, Vila Madalena, e toda região metropolitana de São Paulo.
+                    </p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 GessoPro. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+    <!-- WhatsApp Flutuante -->
+    <a href="https://wa.me/5511999999999" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp" style="font-size: 28px; color: white;"></i>
+    </a>
+    
+    <!-- Setinha para cima -->
+<div class="arrow-up" id="arrowUp" aria-label="Voltar ao topo">
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="white" viewBox="0 0 24 24">
+    <path d="M12 4l6 6H6z"/>
+    <path d="M12 8l6 6H6z"/>
+  </svg>
+</div>
+
+    <script>
+        // Modal functionality
+        const modal = document.getElementById('scheduleModal');
+        const btn = document.getElementById('scheduleBtn');
+        const span = document.getElementsByClassName('close')[0];
+        const form = document.getElementById('scheduleForm');
+        btn.onclick = function() {
+            modal.style.display = 'block';
+        }
+        span.onclick = function() {
+            modal.style.display = 'none';
+        }
+        window.onclick = function(event) {
+            if (event.target == modal) {
+                modal.style.display = 'none';
+            }
+        }
+        form.onsubmit = function(e) {
+            e.preventDefault();
+            alert('Orçamento solicitado com sucesso! Entraremos em contato em breve para confirmar o agendamento.');
+            form.reset();
+            modal.style.display = 'none';
+        }
+        // Mobile Menu functionality
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const closeMenuBtn = document.getElementById('closeMenu');
+        const mobileMenu = document.getElementById('mobileMenu');
+        function openMobileMenu() {
+            mobileMenu.classList.add('active');
+        }
+        function closeMobileMenu() {
+            mobileMenu.classList.remove('active');
+        }
+        mobileMenuBtn.addEventListener('click', openMobileMenu);
+        closeMenuBtn.addEventListener('click', closeMobileMenu);
+        window.addEventListener('click', function(event) {
+            if (event.target == mobileMenu) {
+                closeMobileMenu();
+            }
+        });
+        // Smooth scrolling
+        document.querySelectorAll('nav a, .mobile-menu a').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 80,
+                        behavior: 'smooth'
+                    });
+                    closeMobileMenu();
+                }
+            });
+        });
+        // Contact form
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Mensagem enviada com sucesso! Entraremos em contato em breve.');
+            this.reset();
+        });
+
+
+         document.addEventListener('DOMContentLoaded', () => {
+    const arrowUp = document.getElementById('arrowUp');
+
+    if (!arrowUp) return;
+
+    // Mostrar/esconder botão conforme o scroll
+    const toggleArrow = () => {
+      const threshold = 300;
+      if (window.scrollY > threshold) {
+        arrowUp.classList.add('show');
+      } else {
+        arrowUp.classList.remove('show');
+      }
+    };
+
+    // Scroll suave ao clicar no botão
+    arrowUp.addEventListener('click', () => {
+      window.scrollTo({
+        top: 0,
+        behavior: 'smooth'
+      });
+    });
+
+    window.addEventListener('scroll', toggleArrow);
+    window.addEventListener('resize', toggleArrow); // Atualiza se redimensionar
+    toggleArrow(); // Verifica estado inicial
+  });
+        // FAQ
+        document.querySelectorAll('.faq-question').forEach(button => {
+            button.addEventListener('click', () => {
+                const answer = button.nextElementSibling;
+                const icon = button.querySelector('i');
+                if (answer.style.display === 'block') {
+                    answer.style.display = 'none';
+                    icon.style.transform = 'rotate(0deg)';
+                } else {
+                    answer.style.display = 'block';
+                    icon.style.transform = 'rotate(180deg)';
+                }
+            });
+        });
+        // Hero Carousel
+        document.addEventListener('DOMContentLoaded', () => {
+            const carousel = document.getElementById('heroCarousel');
+            const slides = carousel.querySelectorAll('.carousel-slide');
+            const navContainer = document.getElementById('carouselNav');
+            let currentIndex = 0;
+            // Create navigation dots
+            slides.forEach((_, index) => {
+                const dot = document.createElement('div');
+                dot.classList.add('carousel-dot');
+                if (index === 0) dot.classList.add('active');
+                dot.addEventListener('click', () => goToSlide(index));
+                navContainer.appendChild(dot);
+            });
+            const dots = navContainer.querySelectorAll('.carousel-dot');
+            function updateCarousel() {
+                carousel.style.transform = `translateX(-${currentIndex * 100}%)`;
+                dots.forEach((dot, index) => {
+                    dot.classList.toggle('active', index === currentIndex);
+                });
+            }
+            function goToSlide(index) {
+                currentIndex = index;
+                updateCarousel();
+            }
+            function nextSlide() {
+                currentIndex = (currentIndex + 1) % slides.length;
+                updateCarousel();
+            }
+            // Auto slide every 4 seconds
+            setInterval(nextSlide, 4000);
+            // Initialize
+            updateCarousel();
+        });
+        // Close mobile menu on link click
+        function closeMobileMenu() {
+            document.getElementById('mobileMenu').classList.remove('active');
+        }
+
+        // Efeito de aparecer ao rolar
+const galleryItems = document.querySelectorAll('.gallery-item');
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach((entry, index) => {
+    if (entry.isIntersecting) {
+      setTimeout(() => {
+        entry.target.classList.add('visible');
+      }, index * 200); // Delay entre os cards
+    }
+  });
+}, { threshold: 0.2 });
+
+galleryItems.forEach(item => observer.observe(item));
+
+// Antes e Depois ao clicar
+galleryItems.forEach(item => {
+  const img = item.querySelector("img");
+  const before = item.getAttribute("data-before");
+  const after = item.getAttribute("data-after");
+  let showingBefore = true;
+
+  item.addEventListener("click", () => {
+    img.src = showingBefore ? after : before;
+    showingBefore = !showingBefore;
+  });
+});
+
+    </script>
+</body>
+</html>
